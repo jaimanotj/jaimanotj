@@ -1,16 +1,75 @@
-## Hi there 👋
+# Hi, I'm Jaimano 👋
 
-<!--
-**jaimanotj/jaimanotj** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## 💻 About Me
 
-Here are some ideas to get you started:
+Software Engineer with nearly 4 years of experience in software development, automation, release management, deployments, and application troubleshooting.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I enjoy building automation, improving deployment workflows, solving operational challenges, and designing reliable cloud-native solutions.
+
+Currently expanding my expertise in Cloud & DevOps through hands-on projects and continuous learning.
+
+---
+
+## 🚀 Tech Stack
+
+### ☁️ Cloud
+- AWS
+
+### 📦 Containers & Orchestration
+- Docker
+- Kubernetes
+
+### 🔄 CI/CD
+- Jenkins
+- GitHub Actions
+
+### 🏗 Infrastructure as Code
+- Terraform *(Learning)*
+
+### ⚙️ Configuration Management
+- Ansible *(Learning)*
+
+### 📊 Monitoring & Observability
+- Prometheus *(Learning)*
+- Grafana *(Learning)*
+
+### 🌐 Web & Reverse Proxy
+- Nginx *(Learning)*
+
+### 💻 Programming
+- Python
+- C#
+- SQL
+
+### 🐧 Operating Systems
+- Linux
+
+### 🔀 Version Control
+- Git
+- GitHub
+
+---
+
+## 🎯 Current Focus
+
+- Kubernetes
+- Terraform
+- Building an End-to-End DevOps Project
+- Strengthening Cloud & DevOps Engineering skills
+
+---
+
+## 📈 2026 Goals
+
+- Build production-style DevOps projects
+- Master Kubernetes ecosystem
+- Learn Infrastructure as Code
+- Improve automation using Python
+- Contribute consistently on GitHub
+
+---
+
+## 🤝 Let's Connect
+
+- 💼 [LinkedIn](https://www.linkedin.com/in/jaimano-t-b578951b1)
+- 📧 jaimanotj@gmail.com
